@@ -11,7 +11,7 @@
 | `Instagram-Comment-Finder-Setup-1.2.0.exe` | نسخهٔ نصبی. بعد از نصب از منوی شروع باز می‌شود. |
 | `Instagram-Comment-Finder-1.2.0-portable.exe` | بدون نصب. فایل را اجرا کنید. |
 
-فایل‌ها در صفحهٔ [Releases](../../releases/latest) هم هستند.
+فایل‌ها فقط در صفحهٔ [Releases](../../releases/latest) گذاشته می‌شوند، چون هر کدام از سقف ۱۰۰ مگابایت گیت‌هاب بزرگ‌ترند.
 
 ## تازه در ۱.۲.۰
 
