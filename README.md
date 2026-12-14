@@ -46,6 +46,13 @@
 Get-FileHash .\Instagram-Comment-Finder-Setup-1.2.0.exe -Algorithm SHA256
 ```
 
+هش SHA-256:
+
+| فایل | هش |
+| --- | --- |
+| Setup 1.2.0 | `0340685b626ea907d6b4e13026746d5fe13b7b81fe31e51688b9a9073ab4709c` |
+| Portable 1.2.0 | `9da705cadd266f11941d3898b7e1a8fdc3f70555f4f32cfba1dbc8c9f3d27cf6` |
+
 ## پشتیبانی
 
 برای گزارش خطا یا پرسش، در بخش Issues همین مخزن پیام بگذارید.
